@@ -1,0 +1,237 @@
+{
+  "model": "facebook/m2m100_418M",
+  "revision": "55c2e61",
+  "elapsed_seconds": 193.9,
+  "coverage": {
+    "en": {
+      "samples": 4,
+      "passed_numbers": 2
+    },
+    "ja": {
+      "samples": 4,
+      "passed_numbers": 0
+    },
+    "de": {
+      "samples": 4,
+      "passed_numbers": 2
+    },
+    "es": {
+      "samples": 4,
+      "passed_numbers": 2
+    },
+    "pt": {
+      "samples": 4,
+      "passed_numbers": 2
+    },
+    "hi": {
+      "samples": 4,
+      "passed_numbers": 3
+    },
+    "zh": {
+      "samples": 4,
+      "passed_numbers": 0
+    }
+  },
+  "samples": [
+    {
+      "article": "3e7bccb154efc3be8b99901b",
+      "field": "title",
+      "source_language": "ru",
+      "original": "✍️ Публикуем Резюме обсуждения ключевой ставки по итогам заседания 18 декабряМатериал отражает основные моменты дискуссии об экономике, инфляции, денежно-кредитных и внешних условиях, а также о решении по ключевой ставке",
+      "translations": {
+        "en": {
+          "m2m100": "✍️ Publish a Summary of the key rate discussion on the results of the 18th December meetingThe material reflects the key points of the discussion on the economy, inflation, monetary and external conditions, as well as the key rate decision",
+          "argos": "Summary of the discussion of the key rate following the meeting on December 18 The material reflects the main points of the discussion about the economy, inflation, monetary and external conditions, as well as the decision on the key rate",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "ja": {
+          "m2m100": "✍️ 12月18日の会議の結果に基づく重要利率の議論の概要を公開する材料は、経済、インフレ、現金および外部の状況、および重要利率の決定に関する議論の主なポイントを反映します。",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "de": {
+          "m2m100": "✍️ Wir veröffentlichen Zusammenfassung der Diskussion über die Schlüsselfalt am 18. DezemberMaterial spiegelt die wichtigsten Punkte der Diskussion über Wirtschaft, Inflation, Geld- und Außenbedingungen sowie über die Entscheidung über die Schlüsselfalt",
+          "argos": "Zusammenfassung der Diskussion über den Leitzins nach dem Treffen am 18. Dezember Das Material spiegelt die Hauptpunkte der Diskussion über die Wirtschaft, Inflation, monetäre und externe Bedingungen sowie die Entscheidung über den Leitzins wider",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "es": {
+          "m2m100": "✍️ Publicamos el resumen de la discusión sobre la tasa clave en los resultados de la reunión del 18 de diciembreEl material refleja los principales puntos de la discusión sobre la economía, la inflación, las condiciones monetarias y externas, así como la decisión sobre la tasa clave",
+          "argos": "Resumen del debate de la tasa clave tras la reunión del 18 de diciembre El material refleja los principales puntos del debate sobre la economía, la inflación, las condiciones monetarias y externas, así como la decisión sobre la tasa clave",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "pt": {
+          "m2m100": "✍️ Publicamos Resumo da discussão sobre a taxa-chave nos resultados da reunião de 18 de dezembroA matéria refletirá os principais pontos da discussão sobre a economia, a inflação, as condições monetárias e externas, bem como a decisão sobre a taxa-chave",
+          "argos": "Resumo da discussão da taxa-chave após a reunião de 18 de dezembro O material reflete os principais pontos da discussão sobre a economia, inflação, condições monetárias e externas, bem como a decisão sobre a taxa-chave",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "hi": {
+          "m2m100": "✍️ हम 18 दिसंबर की बैठक के परिणामों पर कुंजी दर पर चर्चा का सारांश प्रकाशित करते हैं सामग्री अर्थव्यवस्था, मुद्रास्फीति, मौद्रिक और बाहरी परिस्थितियों के बारे में चर्चा के मुख्य बिंदुओं को दर्शाती है, साथ ही कुंजी दर पर निर्णय के बारे में भी",
+          "argos": "18 दिसंबर को बैठक के बाद प्रमुख दर की चर्चा का सारांश सामग्री अर्थव्यवस्था, मुद्रास्फीति, मौद्रिक और बाहरी स्थितियों के बारे में चर्चा के मुख्य बिंदुओं को दर्शाता है, साथ ही कुंजी दर पर निर्णय भी करता है।",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "zh": {
+          "m2m100": "✍️ 发布 12 月 18 日会议的关键利率讨论总结 该材料反映了经济、通货膨胀、货币和外部条件以及关键利率决策的主要议题",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        }
+      }
+    },
+    {
+      "article": "3e7bccb154efc3be8b99901b",
+      "field": "fact",
+      "source_language": "ru",
+      "original": "✍️ Публикуем Резюме обсуждения ключевой ставки по итогам заседания 18 декабряМатериал отражает основные моменты дискуссии об экономике, инфляции, денежно-кредитных и внешних условиях, а также о решении по ключевой ставке.🟣 Главной темой обсуждения стала оценка устойчивой инфляции. По итогам обсуждения участники согласились, что устойчивая инфляция не снижается, а диапазон ее оценок расширился с 5–6 до 5–7% в пересчете на год.🟣 Большинство участников считали, что умеренно жесткие денежно-кредитные условия продолжают сдерживать внутренний спрос. Для более точной оценки ситуации нужно дождаться дополнительных данных.По итогам обсуждения ключевая ставка была сохранена на уровне 14% годовых.",
+      "translations": {
+        "en": {
+          "m2m100": "✍️ Publish a Summary of the key rate discussion on the results of the 18th December meetingThe material reflects the main points of the discussion on the economy, inflation, monetary and external conditions, as well as the key rate solution. The main topic of the discussion was the assessment of sustainable inflation. According to the results of the discussion, participants agreed that sustainable inflation does not decrease and the range of its assessments expanded from 5–6 to 5–7% in the annual report. Most participants believed that moderate hard monetary and external conditions continue to suppress domestic demand. For more accurate assessment of the situation, additional data should be expected.",
+          "argos": "Summary of the discussion of the key rate following the meeting on December 18 The material reflects the main points of the discussion about the economy, inflation, monetary and external conditions, as well as the decision on the key rate. The main topic of discussion was the assessment of sustainable inflation. As a result of the discussion, the participants agreed that stable inflation is not decreasing, and the range of its estimates has expanded from 5-6 to 5-7% per year. Most participants believed that moderately tight monetary conditions continued to restrain domestic demand. For a more accurate assessment of the situation, you need to wait for additional data. Following the discussion, the key rate was maintained at 14% per annum.",
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "ja": {
+          "m2m100": "✍️ 12月18日の会議の概要を公開する材料は、経済、インフレ、現金および外部の状況についての議論の主なポイントを反映し、重要な利率の決定についても説明します。議論の主なテーマは、持続可能なインフレの評価でした。議論の結果、参加者は、持続可能なインフレが低下しないことに同意し、その評価の範囲は年間の5〜6〜5〜7%に拡大しました。参加者のほとんどは、適度に厳しい現金の条件が国内の需要を抑制し続けていると考えています。状況をより正確に評価するには、追加のデータを待つ必要があります。議論の結果、持続可能なインフレは年間の14%のレベルで保存されました。",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "de": {
+          "m2m100": "✍️ Wir veröffentlichen ein Zusammenhang der Diskussion über die Schlüsselfalt am 18. DezemberMaterial spiegelt die wichtigsten Punkte des Diskussions über Wirtschaft, Inflation, Geld- und Außenbedingungen sowie die Entscheidung über die Schlüsselfalt. Das Haupthema des Diskussions war die Bewertung der nachhaltigen Inflation. Nach den Ergebnissen der Diskussion stimmten die Teilnehmer zu, dass die nachhaltige Inflation nicht sinkt und das Abschnitt der Bewertungen von 5-6 bis 5-7% im Jahresabschnitt erweitert wurde. Die meisten Teilnehmer glaubten, dass moderate Geld- und Kreditbedingungen die innere Nachfrage weiterhin unterdrücken.",
+          "argos": "Zusammenfassung der Diskussion über den Leitzins nach dem Treffen am 18. Dezember Das Material spiegelt die Hauptpunkte der Diskussion über die Wirtschaft, Inflation, monetäre und externe Bedingungen sowie die Entscheidung über den Leitzins wider. Hauptthema der Diskussion war die Bewertung der nachhaltigen Inflation. Als Ergebnis der Diskussion waren sich die Teilnehmer einig, dass die stabile Inflation nicht abnimmt und die Bandbreite ihrer Schätzungen von 5-6 auf 5-7% pro Jahr erweitert wurde. Die meisten Teilnehmer glaubten, dass mäßig angespannte monetäre Bedingungen weiterhin die Binnennachfrage zügeln. Für eine genauere Einschätzung der Situation müssen Sie auf zusätzliche Daten warten. Im Anschluss an die Diskussion wurde der Leitzins bei 14% pro Jahr beibehalten.",
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "es": {
+          "m2m100": "✍️ Publicamos el resumen de la discusión sobre la tasa clave en los resultados de la reunión del 18 de diciembreEl material refleja los puntos clave de la discusión sobre la economía, la inflación, las condiciones monetarias y externas, así como la decisión sobre la tasa clave. El tema principal de la discusión fue la evaluación de la inflación sostenible. Según los resultados de la discusión, los participantes acordaron que la inflación sostenible no disminuyera y que su rango de evaluación se extendió de 5-6 a 5-7% en el informe anual. La mayoría de los participantes creían que las condiciones monetarias moderadamente rígidas siguen retrasando la demanda interna. Para una evaluación más precisa de la situación, se necesitan esperar datos adicionales.",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "pt": {
+          "m2m100": "✍️ Publicamos um resumo da discussão sobre a taxa-chave nos resultados da reunião de 18 de dezembroA matéria reflete os principais pontos da discussão sobre a economia, a inflação, as condições monetárias e externas, bem como a decisão sobre a taxa-chave. O tema principal da discussão foi a avaliação da inflação sustentável.No final da discussão, os participantes concordaram que a inflação sustentável não diminuiu e que o seu alcance de avaliações se estendeu de 5-6 para 5-7% no relatório anual. A maioria dos participantes acreditava que as condições monetárias moderadamente rígidas continuavam a inibir a demanda interna.Para uma avaliação mais precisa da situação, precisavam-se de dados adicionais.",
+          "argos": "Resumo da discussão da taxa-chave após a reunião de 18 de dezembro O material reflete os principais pontos da discussão sobre a economia, inflação, condições monetárias e externas, bem como a decisão sobre a taxa-chave. O principal tema de discussão foi a avaliação da inflação sustentável. Como resultado da discussão, os participantes concordaram que a inflação estável não está diminuindo, e o intervalo de suas estimativas se expandiu de 5-6 para 5-7% ao ano. A maioria dos participantes acreditava que as condições monetárias moderadamente apertadas continuaram a restringir a procura interna. Para uma avaliação mais precisa da situação, você precisa esperar por dados adicionais. Após a discussão, a taxa-chave foi mantida em 14% ao ano.",
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "hi": {
+          "m2m100": "✍️ हम 18 दिसंबर की बैठक के परिणामों पर कुंजी दर पर चर्चा का सारांश प्रकाशित करते हैंवस्तु अर्थव्यवस्था, मुद्रास्फीति, मौद्रिक और बाहरी परिस्थितियों के बारे में चर्चा के मुख्य बिंदुओं को दर्शाती है, साथ ही साथ कुंजी दर पर निर्णय लेने के बारे में. चर्चा का मुख्य विषय सतत मुद्रास्फीति का मूल्यांकन था. चर्चा के परिणामों के अनुसार, प्रतिभागियों ने सहमति व्यक्त की कि सतत मुद्रास्फीति कम नहीं होती है और इसकी मूल्यांकन का दायरा 5-6 से 5-7% तक बढ़ गया है. अधिकांश प्रतिभागियों का मानना है कि मध्यम रूप से कठोर मौद्रिक और बाहरी परिस्थितियों ने आंतरिक मांग को रोकना जारी रखा है. स्थिति का अधिक सटीक मूल्यांकन करने के लिए, अतिरिक्त डेटा की प्रतीक्षा की आवश्यकता है.",
+          "argos": "18 दिसंबर को बैठक के बाद प्रमुख दर की चर्चा का सारांश सामग्री अर्थव्यवस्था, मुद्रास्फीति, मौद्रिक और बाहरी स्थितियों के बारे में चर्चा के मुख्य बिंदुओं को दर्शाता है, साथ ही कुंजी दर पर निर्णय भी दर्शाता है। चर्चा का मुख्य विषय स्थायी मुद्रास्फीति का आकलन था। चर्चा के परिणामस्वरूप, प्रतिभागियों ने सहमति व्यक्त की कि स्थिर मुद्रास्फीति कम नहीं है, और इसके अनुमानों की सीमा प्रति वर्ष 5-6 से 5-7% तक बढ़ा है। अधिकांश प्रतिभागियों का मानना था कि मध्यम रूप से तंग मौद्रिक स्थितियों ने घरेलू मांग को रोकने के लिए जारी रखा। स्थिति के सटीक आकलन के लिए, आपको अतिरिक्त डेटा के लिए इंतजार करना होगा। चर्चा के बाद, मुख्य दर प्रति वर्ष 14% पर रखी गई थी।",
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "zh": {
+          "m2m100": "✍️ 发布 12 月 18 日会议的关键利率讨论概述 该材料反映了关于经济、通货膨胀、货币和外部条件的讨论的主要议题以及关键利率的解决方案。 讨论的主题是可持续通货膨胀的评估。 讨论结果显示,参与者同意,可持续通货膨胀不会下降,其评估范围在年度评估中从 5-6 到 5-7% 扩大。 大多数参与者认为,适度严格的货币和外部条件继续抑制国内需求。 为了更准确地评估情况,需要等待额外数据。",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        }
+      }
+    },
+    {
+      "article": "68a9334f5a3edef34e8e3eb7",
+      "field": "title",
+      "source_language": "ru",
+      "original": "🪙 Банк России продлил льготный период для бизнеса по операциям с цифровыми рублями Компании продолжат принимать оплату, делать переводы или выплачивать зарплату в цифровых рублях без комиссий до 1 апреля 2028 года.",
+      "translations": {
+        "en": {
+          "m2m100": "The Bank of Russia has extended the preference period for the digital rubles transactions, the company will continue to receive payments, make transfers or pay payments in digital rubles without commissions until April 1, 2028.",
+          "argos": "The Bank of Russia extended the grace period for business operations with digital rubles The companies will continue to accept payment, make transfers or pay salaries in digital rubles without commissions until April 1, 2028.",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "ja": {
+          "m2m100": "ロシア銀行は、デジタルルーブル取引のための利息期間を延長しました 企業は、2028年4月1日まで、デジタルルーブルで支払いを受け取る、転送または支払いを継続します。",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "de": {
+          "m2m100": "Die Bank Russlands verlängert den Vergütungszeitraum für die Geschäftstätigkeit mit digitalen Rubeln Die Unternehmen werden weiterhin Zahlungen, Übertragungen oder Löhne in digitalen Rubeln ohne Provisionen bis zum 1. April 2028 annehmen.",
+          "argos": "Die Bank of Russia verlängerte die Gnadenfrist für den Geschäftsbetrieb mit digitalen Rubeln Die Unternehmen werden bis zum 1. April 2028 weiterhin Zahlungen akzeptieren, Überweisungen vornehmen oder Gehälter in digitalen Rubeln ohne Provisionen zahlen.",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "es": {
+          "m2m100": "El Banco de Rusia ha prolongado el período de venta para las operaciones con rublos digitales Las empresas continuarán aceptando pagos, transferencias o pagando salarios en rublos digitales sin comisiones hasta el 1 de abril de 2028.",
+          "argos": "El Banco de Rusia extendió el período de gracia para las operaciones comerciales con rublos digitales Las empresas seguirán aceptando pagos, realizando transferencias o pagando salarios en rublos digitales sin comisiones hasta el 1 de abril de 2028.",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "pt": {
+          "m2m100": "Banco da Rússia estendeu o período de benefício para as operações com rublos digitais As empresas continuarão a receber pagamentos, transferências ou pagamentos em rublos digitais sem comissões até 1 de abril de 2028.",
+          "argos": "O Banco da Rússia estendeu o período de carência para operações comerciais com rublos digitais As empresas continuarão a aceitar pagamentos, fazer transferências ou pagar salários em rublos digitais sem comissões até 1o de abril de 2028.",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "hi": {
+          "m2m100": "बैंक रूस ने डिजिटल रूबल लेनदेन के लिए लाभ अवधि बढ़ाई है कंपनी 1 अप्रैल, 2028 तक डिजिटल रूबल में भुगतान, स्थानांतरण या वेतन का भुगतान जारी रखेगी।",
+          "argos": "बैंक ऑफ रूस ने डिजिटल रूबल के साथ व्यापार संचालन के लिए अनुग्रह अवधि बढ़ा दी कंपनी 1 अप्रैल 2028 तक कमीशन के बिना डिजिटल रूबल में भुगतान स्वीकार करने, हस्तांतरण करने या वेतन देने के लिए जारी रहेगी।",
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "zh": {
+          "m2m100": "俄罗斯银行延长了数字卢布交易的优惠期 公司将继续在2028年4月1日之前接受支付、转账或无佣金支付数字卢布的工资。",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        }
+      }
+    },
+    {
+      "article": "68a9334f5a3edef34e8e3eb7",
+      "field": "fact",
+      "source_language": "ru",
+      "original": "🪙 Банк России продлил льготный период для бизнеса по операциям с цифровыми рублями Компании продолжат принимать оплату, делать переводы или выплачивать зарплату в цифровых рублях без комиссий до 1 апреля 2028 года. С 1 сентября по 29 декабря счета цифрового рубля открыли почти 14 тысяч юридических лиц и индивидуальных предпринимателей, а также почти 336 тысяч граждан. Всего прошло более 336 тысяч операций.",
+      "translations": {
+        "en": {
+          "m2m100": "The Bank of Russia has extended the preferential period for the business on digital rubles Transactions The company will continue to accept payments, make transactions or pay payments in digital rubles without commissions until April 1, 2028. From September 1 to December 29, the digital ruble accounts opened 14 thousand legal entities and individual entrepreneurs, as well as 336 thousand citizens.",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "ja": {
+          "m2m100": "ロシア銀行は、デジタルルーブル取引のための利息期間を延長しました 企業は、2028年4月1日まで料金なしでデジタルルーブルで支払いを受け入れ、転送または給料を支払い続ける。",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "de": {
+          "m2m100": "Die Bank Russlands verlängert die Vergütungsperiode für die Transaktionen mit digitalen Rubel Unternehmen werden weiterhin Zahlungen annehmen, Übertragungen oder Löhne in digitalen Rubel ohne Provision bis zum 1. April 2028. Von 1. September bis zum 29. Dezember wurden fast 14.000 juristische Personen und Einzelunternehmer und auch fast 336.000 Bürger geöffnet. Insgesamt wurden über 336.000 Transaktionen durchgeführt.",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "es": {
+          "m2m100": "El Banco de Rusia ha prolongado el período de ventaja para los negocios de las operaciones de rublos digitales Las compañías continuarán a aceptar pagos, realizar transferencias o pagar salarios en rublos digitales sin comisiones hasta el 1 de abril de 2028. Desde el 1 de septiembre hasta el 29 de diciembre, las cuentas de rublos digitales se han abierto casi 14 mil personas jurídicas y empresarios individuales, así como casi 336 mil ciudadanos.",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "pt": {
+          "m2m100": "Banco da Rússia prolongou o período de preferência para as operações com rublos digitais As empresas continuarão a receber pagamentos, fazer transferências ou pagar salários em rublos digitais sem comissões até 1 de abril de 2028. De 1 de setembro a 29 de dezembro, a conta do rublo digital abriu quase 14 mil pessoas jurídicas e empresários individuais, bem como quase 336 mil cidadãos.",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        },
+        "hi": {
+          "m2m100": "बैंक रूस ने डिजिटल रूबल लेनदेन पर व्यापार के लिए लाभ अवधि बढ़ाई है कंपनी 1 अप्रैल 2028 तक डिजिटल रूबल में भुगतान, स्थानांतरण या वेतन का भुगतान करना जारी रखेगी. 1 सितंबर से 29 दिसंबर तक डिजिटल रूबल के खातों को लगभग 14 हजार कानूनी व्यक्तियों और व्यक्तिगत उद्यमियों के साथ-साथ लगभग 336 हजार नागरिकों द्वारा खोला गया है. कुल मिलाकर 336 हजार से अधिक लेनदेन किए गए हैं.",
+          "argos": null,
+          "numeric_check": true,
+          "unchanged": false
+        },
+        "zh": {
+          "m2m100": "俄罗斯银行延长了数字卢布交易业务的优惠期 公司将继续接受支付、转账或在2028年4月1日之前无佣金支付数字卢布的工资。 从9月1日到12月29日,数字卢布的账户开设了近14000名法人和个人企业家,以及近336000名公民。",
+          "argos": null,
+          "numeric_check": false,
+          "unchanged": false
+        }
+      }
+    }
+  ]
+}
