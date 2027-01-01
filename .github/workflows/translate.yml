@@ -1,0 +1,120 @@
+name: Bachman Opinion — offline translation
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 */2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: bachman-translate
+  cancel-in-progress: false
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: '2'
+      ARGOS_DEVICE_TYPE: cpu
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.local/share/argos-translate
+            ~/.cache/argos-translate
+            ~/stanza_resources
+            ~/.cache/pip
+          key: argos-translation-v1-${{ runner.os }}
+      - name: Install open-source translator
+        run: python -m pip install 'argostranslate>=1.9,<2'
+      - name: Translate public news offline
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, re, urllib.request
+          from pathlib import Path
+          from argostranslate import package, translate
+          LANGS = ('ru','en','ja','de','es','pt','hi','zh')
+          URL = 'https://news.bachmannhegemony.ru/feed.json'
+          def fields(card):
+              for name in ('title','fact'):
+                  if isinstance(card.get(name),dict): yield card[name]
+              if isinstance(card.get('source',{}).get('name'),dict): yield card['source']['name']
+              for p in card.get('positions',[]):
+                  for name in ('agency','speaker','text'):
+                      if isinstance(p.get(name),dict): yield p[name]
+                  if isinstance(p.get('source',{}).get('name'),dict): yield p['source']['name']
+          def digest(src,raw,dst):
+              return hashlib.sha256(json.dumps([src,raw,dst],ensure_ascii=False).encode()).hexdigest()
+          def numbers(text):
+              return sorted(re.findall(r'\d+',text))
+          req=urllib.request.Request(URL,headers={'User-Agent':'Bachman-Offline-Translator/1.0','Cache-Control':'no-cache'})
+          with urllib.request.urlopen(req,timeout=30) as r:
+              body=r.read(2_000_001)
+          if len(body)>2_000_000: raise ValueError('Feed too large')
+          feed=json.loads(body)
+          if feed.get('schema_version')!=1 or not isinstance(feed.get('articles'),list): raise ValueError('Invalid feed schema')
+          dest=Path('translations.json')
+          old=json.loads(dest.read_text()) if dest.exists() else {}
+          old=old.get('entries',{}) if old.get('schema_version')==1 else {}
+          jobs={}
+          entries={}
+          for card in feed['articles'][:40]:
+              for f in fields(card):
+                  src=next((k for k,v in f.items() if k in LANGS and isinstance(v,str) and v.strip()),None)
+                  if not src: continue
+                  raw=f[src]
+                  if len(raw)>5000: continue
+                  for dst in LANGS:
+                      if dst==src: continue
+                      k=digest(src,raw,dst)
+                      if isinstance(f.get(dst),str) and f[dst].strip():
+                          entries[k]=f[dst]; continue
+                      if isinstance(old.get(k),str) and old[k].strip():
+                          entries[k]=old[k]; continue
+                      jobs[k]=(src,raw,dst)
+          if jobs:
+              # English pivot allows cross-language translations with a small set of models.
+              needed=set()
+              for src,_,dst in jobs.values():
+                  if src!='en': needed.add((src,'en'))
+                  if dst!='en': needed.add(('en',dst))
+              installed={(p.from_code,p.to_code) for p in package.get_installed_packages() if hasattr(p,'from_code')}
+              missing=needed-installed
+              if missing:
+                  package.update_package_index()
+                  available=package.get_available_packages()
+                  for a,b in sorted(missing):
+                      candidates=[p for p in available if getattr(p,'from_code',None)==a and getattr(p,'to_code',None)==b]
+                      if not candidates: raise RuntimeError(f'Model unavailable: {a}->{b}')
+                      package.install_from_path(candidates[-1].download())
+              for k,(src,raw,dst) in jobs.items():
+                  try:
+                      result=translate.translate(raw,src,dst).strip()
+                      if result and result!=raw and len(result)<=5000 and numbers(raw)==numbers(result):
+                          entries[k]=result
+                      else:
+                          print(f'Skipped unchanged or numeric mismatch: {src}->{dst}')
+                  except Exception as exc:
+                      print(f'Translation failed: {src}->{dst}: {type(exc).__name__}')
+              produced=len(set(entries)&set(jobs))
+              print(f'New translations: {produced}/{len(jobs)}')
+              if not produced and not entries: raise RuntimeError('No translations produced')
+          if not entries: raise RuntimeError('No translation entries; keeping previous cache')
+          payload={'schema_version':1,'entries':entries}
+          encoded=json.dumps(payload,ensure_ascii=False,sort_keys=True,indent=2)+'\n'
+          dest.write_text(encoded,encoding='utf-8')
+          print(f'Total available translations: {len(entries)}')
+          PY
+      - name: Save translations
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add translations.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update public news translations'
+            git push
+          fi
