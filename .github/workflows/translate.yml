@@ -15,6 +15,7 @@ jobs:
     env:
       OMP_NUM_THREADS: '2'
       ARGOS_DEVICE_TYPE: cpu
+      ARGOS_CHUNK_TYPE: MINISBD
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,7 +35,7 @@ jobs:
         shell: bash
         run: |
           python - <<'PY'
-          import hashlib, json, os, re, urllib.request
+          import hashlib, json, os, re, traceback, urllib.request
           from pathlib import Path
           from argostranslate import package, translate
           LANGS = ('ru','en','ja','de','es','pt','hi','zh')
@@ -91,6 +92,7 @@ jobs:
                       candidates=[p for p in available if getattr(p,'from_code',None)==a and getattr(p,'to_code',None)==b]
                       if not candidates: raise RuntimeError(f'Model unavailable: {a}->{b}')
                       package.install_from_path(candidates[-1].download())
+              reported_error=False
               for k,(src,raw,dst) in jobs.items():
                   try:
                       result=translate.translate(raw,src,dst).strip()
@@ -100,6 +102,9 @@ jobs:
                           print(f'Skipped unchanged or numeric mismatch: {src}->{dst}')
                   except Exception as exc:
                       print(f'Translation failed: {src}->{dst}: {type(exc).__name__}')
+                      if not reported_error:
+                          traceback.print_exc()
+                          reported_error=True
               produced=len(set(entries)&set(jobs))
               print(f'New translations: {produced}/{len(jobs)}')
               if not produced and not entries: raise RuntimeError('No translations produced')
